@@ -1,5 +1,21 @@
 export const projects = [
     {
+        id: 18,
+        en: {
+            title: 'Movie Search Engine',
+            description: 'A web application developed with React that allows users to search for movies by title. It consumes the OMDb REST API via asynchronous requests and renders the results dynamically.',
+        }, 
+        es: {
+            title: 'Buscador de Películas',
+            description: 'Aplicación web desarrollada con React que permite buscar películas por título. Consume la API REST de OMDb mediante peticiones asíncronas y renderiza los resultados de forma dinámica.',
+        }, 
+        category: 'web',
+        image: '/images/portfolio/HeaderLab.webp',
+        tags: ['React.js', 'Vite', 'Tailwind CSS', 'JS'],
+        demoLink: 'https://buscador-peliculas-865a83.netlify.app/',
+        codeLink: 'https://github.com/faidrn/react-journey/tree/main/04-react-buscador-peliculas',
+    },
+    {
         id: 17,
         en: {
             title: 'HeaderLab',
