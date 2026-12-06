@@ -1,5 +1,21 @@
 export const projects = [
     {
+        id: 19,
+        en: {
+            title: 'PulseMarket — Real-Time Crypto Market Terminal',
+            description: 'Modern crypto tracking interface with SVG charts and live alerts using React, TypeScript, and WebSockets.',
+        }, 
+        es: {
+            title: 'PulseMarket — Terminal de Mercado Cripto en Tiempo Real',
+            description: 'Interfaz moderna de seguimiento cripto con gráficos SVG y alertas en vivo con React, TypeScript y WebSockets. ',
+        }, 
+        category: 'web',
+        image: '/images/portfolio/pulsemarket-client.webp',
+        tags: ['React.js', 'Vite', 'API Rest', 'TypeScript', 'WebSockets'],
+        demoLink: '#',
+        codeLink: 'https://github.com/faidrn/react-journey/tree/main/04-react-buscador-peliculas',
+    },
+    {
         id: 18,
         en: {
             title: 'Movie Search Engine',

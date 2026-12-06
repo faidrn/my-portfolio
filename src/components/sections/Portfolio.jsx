@@ -102,14 +102,16 @@ const Portfolio = () => {
                                 <div
                                     className="absolute inset-0 bg-opacity-0 group-hover:bg-opacity-70 transition-all duration-300 flex items-center justify-center gap-4"
                                 >
-                                    <a 
-                                        href={project.demoLink}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 size-12 bg-white rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white"
-                                    >
-                                        <FiExternalLink className="size-6" />
-                                    </a>
+                                    {project.demoLink !== '#' && (
+                                        <a 
+                                            href={project.demoLink}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 size-12 bg-white rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white"
+                                        >
+                                            <FiExternalLink className="size-6" />
+                                        </a>
+                                    )}
                                     <a 
                                         href={project.codeLink}
                                         target="_blank"
