@@ -12,8 +12,8 @@ export const projects = [
         category: 'web',
         image: '/images/portfolio/pulsemarket-client.webp',
         tags: ['React.js', 'Vite', 'API Rest', 'TypeScript', 'WebSockets'],
-        demoLink: '#',
-        codeLink: 'https://github.com/faidrn/react-journey/tree/main/04-react-buscador-peliculas',
+        demoLink: 'https://pulsemarket-client.netlify.app/',
+        codeLink: 'https://github.com/faidrn/pulsemarket',
     },
     {
         id: 18,
