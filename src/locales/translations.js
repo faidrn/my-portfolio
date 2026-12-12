@@ -74,10 +74,13 @@ export const translations = {
         'portfolio.title': 'Portfolio',
         'portfolio.subtitle': 'My lastest work',
         'portfolio.filter.all': 'All',
-        'portfolio.filter.web': 'Web', 
-        'portfolio.filter.mobile': 'Mobile',
+        'portfolio.filter.api': 'API',
+        'portfolio.filter.backend': 'Backend',
         'portfolio.filter.design': 'Design',
+        'portfolio.filter.frontend': 'Frontend',
+        'portfolio.filter.mobile': 'Mobile',
         'portfolio.filter.python': 'Python',
+        'portfolio.filter.web': 'Web', 
         'portfolio.view': 'View Project',
 
         // Blog (código viejo, ya no lo uso en el componente blog)

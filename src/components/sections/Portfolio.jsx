@@ -16,11 +16,19 @@ const Portfolio = () => {
     const projectsPerPage = 6;
 
     //const filters = ['all', 'web', 'mobile', 'design', 'python'];
-    const filters = ['all', 'web', 'python'];
+    const filters = ['all', 'api', 'backend', 'frontend', 'python', 'web'   ];
 
-    const filteredProjects = activeFilter === 'all' 
-        ? projects 
-        : projects.filter(project => project.category === activeFilter);
+
+    const filteredProjects =
+        activeFilter === 'all'
+            ? projects
+            : projects.filter((project) => {
+                const categories = Array.isArray(project.category)
+                ? project.category
+                : [project.category];
+
+                return categories.includes(activeFilter);
+            });
 
     
     // Calculate pagination
@@ -29,10 +37,9 @@ const Portfolio = () => {
   const indexOfFirstProject = indexOfLastProject - projectsPerPage;
   const currentProjects = filteredProjects.slice(indexOfFirstProject, indexOfLastProject);
 
-  // Reset to page 1 when filter changes
   const handleFilterChange = (filter) => {
     setActiveFilter(filter);
-    setCurrentPage(1);
+    setCurrentPage(1);  // Reset to page 1 when filter changes
   };
 
   const handlePageChange = (pageNumber) => {
@@ -172,7 +179,7 @@ const Portfolio = () => {
                             key={pageNumber}
                             variant={currentPage === pageNumber ? 'default' : 'outline'}
                             onClick={() => handlePageChange(pageNumber)}
-                            className={`min-w-10] ${
+                            className={`min-w-10 ${
                             currentPage === pageNumber ? 'bg-blue-600 hover:bg-blue-700 text-white' : 'border-gray-300'
                             }`}
                         >
