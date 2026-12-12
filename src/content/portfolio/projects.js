@@ -1,5 +1,21 @@
 export const projects = [
     {
+        id: 20,
+        en: {
+            title: 'Real-Time IoT Monitoring Dashboard',
+            description: 'A learning project for monitoring simulated devices through an interface built with React and TypeScript. The frontend loads the initial data from a REST API and receives telemetry updates over WebSocket without reloading the page.',
+        }, 
+        es: {
+            title: 'Panel de monitorización IoT en tiempo real',
+            description: 'Un proyecto de aprendizaje para supervisar dispositivos simulados a través de una interfaz desarrollada con React y TypeScript. El frontend carga los datos iniciales desde una API REST y recibe actualizaciones de telemetría mediante WebSocket, sin necesidad de recargar la página.',
+        }, 
+        category: [ 'web', 'frontend', 'api', 'backend' ],
+        image: '/images/portfolio/iot-monitor.webp',
+        tags: ['React.js', 'Vite', 'API Rest', 'TypeScript', 'WebSockets'],
+        demoLink: 'https://iot-monitor-client.netlify.app/',
+        codeLink: 'https://github.com/faidrn/iot-monitor',
+    },
+    {
         id: 19,
         en: {
             title: 'PulseMarket — Real-Time Crypto Market Terminal',
@@ -9,7 +25,7 @@ export const projects = [
             title: 'PulseMarket — Terminal de Mercado Cripto en Tiempo Real',
             description: 'Interfaz moderna de seguimiento cripto con gráficos SVG y alertas en vivo con React, TypeScript y WebSockets. ',
         }, 
-        category: 'web',
+        category: [ 'web', 'frontend', 'api', 'backend' ],
         image: '/images/portfolio/pulsemarket-client.webp',
         tags: ['React.js', 'Vite', 'API Rest', 'TypeScript', 'WebSockets'],
         demoLink: 'https://pulsemarket-client.netlify.app/',
